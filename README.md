@@ -17,14 +17,17 @@ datasets. </p>
 - Environmental Data Analysis
 - Scientific Computing with Python
 
-#### Tools & Technologies
+#### 🛠️ Tools & Technologies
 
-`Python` `QGIS` `Pandas` `NumPy` `Xarray`
-`GeoPandas` `Matplotlib` `Jupyter Notebook` 
-
-### 🛠️ Tools & Technologies
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Xarray](https://img.shields.io/badge/Xarray-2596BE?style=flat-square&logo=xarray&logoColor=white) ![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=geopandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white) ![rioxarray](https://img.shields.io/badge/rioxarray-2A9D8F?style=flat-square)
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="28">
+<img src="https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white" height="28">
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" height="28">
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" height="28">
+<img src="https://img.shields.io/badge/Xarray-579ACA?style=flat-square" height="28">
+<img src="https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square" height="28">
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" height="28">
+<img src="https://img.shields.io/badge/rioxarray-008080?style=flat-square" height="28">
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" height="28">
 
 #### What You'll Find Here
 
